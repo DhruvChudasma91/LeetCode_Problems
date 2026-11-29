@@ -8,9 +8,11 @@ class Solution {
 
             if(nums[i] > nums[(i + 1) % n]) {
 
-                if(condition) return false;
-
-                condition = true;
+                if(condition) {
+                    return false;
+                } else {
+                    condition = true;
+                }
             }
         }
 
