@@ -2,32 +2,34 @@ class Solution {
     public int longestConsecutive(int[] nums) {
         
         int n = nums.length;
+
+        if(n == 0) return 0;
+        
         HashSet<Integer> set = new HashSet<>();
+        int maxLen = 1;
 
         for(int num : nums) {
             set.add(num);
         }
 
-        int longest = 0;
-
         for(int num : set) {
 
             if(set.contains(num - 1)) {
                 continue;
-            } else {
+            } else if(set.contains(num + 1)) {
 
-                int currLen = 1;
-                int currNum = num;
+                int candidate = num;
+                int count = 1;
 
-                while(set.contains(currNum + 1)) {
-                    currLen++;
-                    currNum++;
+                while(set.contains(candidate + 1)) {
+                    count++;
+                    candidate++;
                 }
 
-                longest = Math.max(longest, currLen);
+                maxLen = Math.max(maxLen, count);
             }
         }
 
-        return longest;
+        return maxLen;
     }
 }
