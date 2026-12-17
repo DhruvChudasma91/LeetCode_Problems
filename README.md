@@ -461,4 +461,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0493-reverse-pairs](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0493-reverse-pairs/) | Hard |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
