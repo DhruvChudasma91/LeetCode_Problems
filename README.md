@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/DhruvChudasma91/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/DhruvChudasma91/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/DhruvChudasma91/DSA/tree/master/0203-remove-linked-list-elements) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0018-4sum/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0075-sort-colors/) | Medium |
