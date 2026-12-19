@@ -19,6 +19,7 @@ class Solution {
                 } else {
                     left = mid + 1;
                 }
+
             } else {
 
                 if(nums[mid] <= target && target <= nums[right]) {
@@ -26,9 +27,10 @@ class Solution {
                 } else {
                     right = mid - 1;
                 }
+
             }
-        } 
-          
+        }
+
         return -1;
     }
 }
