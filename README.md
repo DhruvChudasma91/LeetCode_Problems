@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/DhruvChudasma91/DSA/tree/master/0733-flood-fill) |
 | [0740-delete-and-earn](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1036-rotting-oranges](https://github.com/DhruvChudasma91/DSA/tree/master/1036-rotting-oranges) |
@@ -390,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0493-reverse-pairs/) | Hard |
 | [0540-single-element-in-a-sorted-array](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0704-binary-search](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0704-binary-search/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/DhruvChudasma91/LeetCode_Problems/tree/main/0875-koko-eating-bananas/) | Medium |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
